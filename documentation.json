@@ -59,17 +59,6 @@
         ]
       },
       {
-        "tab": "API Reference",
-        "icon": "code",
-        "groups": [
-          {
-            "group": "Endpoints",
-            "openapi": "api-reference/openapi.yaml",
-            "pages": []
-          }
-        ]
-      },
-      {
         "tab": "Help Center",
         "icon": "help-circle",
         "pages": [
@@ -112,21 +101,10 @@
             ]
           }
         ]
-      },
-      {
-        "tab": "Changelog",
-        "icon": "clock",
-        "pages": [
-          {
-            "title": "Release History",
-            "path": "changelog",
-            "icon": "history"
-          }
-        ]
       }
     ]
   },
-  "template": "atlas",
+  "template": "classic",
   "logo-light": "https://blob-cdn.documentation.ai/org-3c42440c-cd98-4fc9-9b9f-e16948143534/doc-9d823f5a-5b26-4b02-9911-f97519566ae4/1771934379896-oaomu5c6nut-LOGO-icon-Nen-xanh.png?q=85&fm=auto&auto=compress%2Cformat",
   "logo-dark": "https://blob-cdn.documentation.ai/org-3c42440c-cd98-4fc9-9b9f-e16948143534/doc-9d823f5a-5b26-4b02-9911-f97519566ae4/1771934392407-x6y4j9g6mho-LOGO-Nen-trang.png?q=85&fm=auto&auto=compress%2Cformat",
   "favicon": "https://blob-cdn.documentation.ai/org-3c42440c-cd98-4fc9-9b9f-e16948143534/doc-9d823f5a-5b26-4b02-9911-f97519566ae4/1771934379896-oaomu5c6nut-LOGO-icon-Nen-xanh.png?q=85&fm=auto&auto=compress%2Cformat",
