@@ -1,0 +1,106 @@
+---
+title: Introduction to AXANH
+description: Discover AXANH, a powerful documentation platform designed to help teams organize and manage project documentation efficiently. Learn about its key features and how it streamlines collaboration.
+---
+
+<Callout kind="info" title="Starter Kit Template">
+  This documentation was generated as a starter kit template based on your brand. Please review and customize the content to accurately reflect your product's features, APIs, and capabilities.
+</Callout>
+
+## Overview
+
+AXANH empowers teams to create, organize, and maintain project documentation with ease. You centralize all your docs in one space, making it simple to collaborate, version control changes, and ensure everyone stays aligned. Whether you manage software projects, engineering workflows, or client deliverables, AXANH scales to fit your needs.
+
+Built for efficiency, AXANH reduces documentation overhead so you focus on your core work. Expect intuitive tools that handle everything from markdown editing to search and permissions.
+
+## Core Features
+
+<Columns cols={3}>
+  <Card title="Intuitive Editor" icon="edit-3" href="#editor">
+    Write docs using familiar markdown with live previews. Embed images, code blocks, and diagrams effortlessly.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="#versions">
+    Track changes with git-like history. Roll back edits and collaborate without conflicts.
+  </Card>
+  <Card title="Team Collaboration" icon="users" href="#collaboration">
+    Share spaces, set permissions, and comment in real-time. Keep your team on the same page.
+  </Card>
+</Columns>
+
+## Quick Start
+
+Get up and running in minutes.
+
+<Steps>
+  <Step title="Create Account" icon="user-plus">
+
+    Sign up at [https://app.axanh.com](https://app.axanh.com). Verify your email to unlock full access.
+
+  </Step>
+  <Step title="Set Up Space" icon="folder-plus">
+
+    Create a new documentation space for your project.
+
+    ```bash
+    # Via dashboard or CLI
+    axanh spaces create my-project-docs
+    ```
+
+  </Step>
+  <Step title="Add First Doc" icon="file-plus">
+
+    Start writing your first page. Use the editor for markdown content.
+
+    <CodeGroup tabs="Markdown,JSON">
+    ````markdown
+    # Welcome
+
+    This is your first doc.
+    ````
+
+    ````json
+    {
+      "title": "Welcome",
+      "content": "This is your first doc."
+    }
+    ````
+    </CodeGroup>
+
+  </Step>
+  <Step title="Invite Team" icon="mail">
+
+    Add collaborators with role-based access.
+
+  </Step>
+</Steps>
+
+## Who Uses AXANH
+
+AXANH suits engineering teams, product managers, and documentation specialists.
+
+<Tabs>
+  <Tab title="Engineering Teams" icon="code">
+    Maintain API docs, architecture diagrams, and deployment guides. Use version control for release notes.
+  </Tab>
+  <Tab title="Product Managers" icon="package">
+    Centralize user guides, onboarding flows, and feature specs. Share with stakeholders securely.
+  </Tab>
+  <Tab title="Freelancers" icon="user">
+    Organize client projects in isolated spaces. Export to PDF or markdown as needed.
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+  Ready to dive deeper? Check the [Quickstart](/quickstart) guide next.
+</Callout>
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="Quickstart" icon="zap" href="/quickstart">
+    Build your first full documentation workflow.
+  </Card>
+  <Card title="Authentication" icon="lock" href="/authentication">
+    Secure your spaces with API keys and SSO.
+  </Card>
+</Columns>

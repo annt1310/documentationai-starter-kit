@@ -1,0 +1,162 @@
+---
+title: Integrations and Extensions
+description: Connect AXANH with your favorite tools and services to enhance your documentation workflow. Learn how to set up integrations for better productivity and data synchronization.
+---
+
+## Overview
+
+AXANH supports seamless integrations with popular project management tools, communication platforms, and automation services. You can embed external content, sync data automatically, and extend functionality through our third-party marketplace.
+
+<Callout kind="tip">
+  Start with our pre-built integrations for quick setup, then explore custom webhooks for advanced automation.
+</Callout>
+
+<Columns cols={3}>
+  <Card title="Jira" icon="git-branch" href="#jira">
+    Sync issues and tasks directly into your docs.
+  </Card>
+  <Card title="Slack" icon="message-circle" href="#slack">
+    Get real-time notifications for updates.
+  </Card>
+  <Card title="GitHub" icon="github" href="#github">
+    Embed repos and pull requests.
+  </Card>
+</Columns>
+
+## Connect to Project Management Tools
+
+Connect AXANH to tools like Jira to keep your documentation in sync with project progress.
+
+### Jira Integration
+
+<Tabs>
+  <Tab title="Cloud" icon="cloud">
+    <Steps>
+      <Step title="Generate API Token" icon="key">
+        In Jira, go to Account Settings > Security > Create and manage API tokens.
+      </Step>
+      <Step title="Add to AXANH" icon="settings">
+        Navigate to Integrations > Jira in your AXANH dashboard and paste the token.
+      </Step>
+      <Step title="Sync Projects" icon="git-pull-request">
+        Select projects to sync. Changes appear in real-time.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Server" icon="server">
+    Use Basic Auth with your email and API token.
+  </Tab>
+</Tabs>
+
+<ParamField query="jira_token" param-type="string" required="true">
+  Your Jira API token for authentication.
+</ParamField>
+
+<ParamField query="project_key" param-type="string" required="false">
+  Optional project key to limit sync scope.
+</ParamField>
+
+## Embedding External Content and APIs
+
+Embed live content from external services using iframes or API calls.
+
+<CodeGroup tabs="Iframe,API">
+  ```html
+  <iframe
+    src="https://your-jira-board.com"
+    width="100%"
+    height="500"
+    frameborder="0"
+  ></iframe>
+  ```
+  ```javascript
+  fetch('https://api.example.com/docs/embed', {
+    headers: { 'Authorization': 'Bearer YOUR_TOKEN' }
+  })
+  .then(res => res.json())
+  .then(data => console.log(data));
+  ```
+</CodeGroup>
+
+## Setting Up Webhooks for Automated Updates
+
+Webhooks enable real-time updates from AXANH to your services.
+
+<Request tabs="cURL,JavaScript">
+  ```bash
+  curl -X POST https://your-webhook-url.com/webhook \
+    -H "Content-Type: application/json" \
+    -d '{
+      "event": "doc_updated",
+      "doc_id": "123",
+      "changes": ["title", "content"]
+    }'
+  ```
+  ```javascript
+  const webhook = 'https://your-webhook-url.com/webhook';
+  fetch(webhook, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      event: 'doc_updated',
+      doc_id: '123'
+    })
+  });
+  ```
+</Request>
+
+<Response tabs="200,400">
+  ```json
+  {
+    "status": "success",
+    "received": true
+  }
+  ```
+  ```json
+  {
+    "error": "Invalid signature"
+  }
+  ```
+</Response>
+
+Follow these steps to configure:
+
+<Steps>
+  <Step title="Create Webhook" icon="link">
+    In AXANH settings, add your endpoint URL.
+  </Step>
+  <Step title="Verify Signature" icon="shield">
+    Use HMAC SHA-256 with your secret key.
+  </Step>
+  <Step title="Test Event" icon="zap">
+    Trigger a test payload to confirm delivery.
+  </Step>
+</Steps>
+
+<Expandable title="Advanced Webhook Security" default-open="false">
+
+Validate payloads with signatures:
+
+```javascript
+const crypto = require('crypto');
+const signature = 'sha256=' + crypto.createHmac('sha256', SECRET).update(payload).digest('hex');
+```
+
+</Expandable>
+
+## Third-Party App Marketplace
+
+Discover and install apps from our marketplace.
+
+<Columns cols={2}>
+  <Card title="Zapier" icon="zap" href="https://zapier.com" target="_blank">
+    Automate workflows with 5000+ apps.
+  </Card>
+  <Card title="Custom Apps" icon="package" href="/docs/marketplace">
+    Build and share your own extensions.
+  </Card>
+</Columns>
+
+<Callout kind="info">
+  Check the marketplace for community-built integrations tailored to engineering workflows.
+</Callout>

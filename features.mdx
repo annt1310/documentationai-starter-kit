@@ -1,0 +1,125 @@
+---
+title: Key Features of AXANH
+description: Explore the essential features of AXANH that enable seamless documentation organization, version control, and team collaboration for projects of any scale.
+---
+
+## Overview
+
+AXANH provides powerful tools to manage your project documentation efficiently. You can create structured pages, collaborate with your team in real-time, track changes with version history, and discover content quickly using search and tags. These features scale from small projects to enterprise-level documentation.
+
+## Key Features
+
+<Columns cols={2}>
+  <Card title="Structured Pages" icon="file-text" href="#structured-pages">
+    Build hierarchical documentation with pages, sections, and nested content.
+  </Card>
+  <Card title="Team Collaboration" icon="users" href="#collaboration">
+    Edit together, leave comments, and resolve changes seamlessly.
+  </Card>
+  <Card title="Version History" icon="git-branch" href="#version-history">
+    Track every change and rollback to previous versions instantly.
+  </Card>
+  <Card title="Search & Tagging" icon="search" href="#search-tagging">
+    Find content fast with powerful search and organized tags.
+  </Card>
+</Columns>
+
+## Creating and Structuring Documentation Pages
+
+Organize your knowledge base with flexible page creation and structure options.
+
+<Steps>
+  <Step title="Create a New Page" icon="plus">
+    Navigate to your project dashboard and select `New Page`. Choose a template like `Guide` or `API Reference` to start with pre-built layouts.
+  </Step>
+  <Step title="Add Structure" icon="layers">
+    Use headings, tables, and components to build hierarchy. Embed `<Callout>` elements for key notes and `<Columns>` for multi-panel layouts.
+  </Step>
+  <Step title="Link Pages" icon="link">
+    Connect pages with internal links like `/quickstart` or anchor links `#section-id` for smooth navigation.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Start with a clear outline using H2 for main sections and H3 for subsections to maintain readability.
+</Callout>
+
+## Collaboration Tools for Team Editing
+
+Enable your team to work together without conflicts.
+
+<Tabs>
+  <Tab title="Real-time Editing" icon="edit-3">
+    Multiple users edit simultaneously. Changes appear live, with cursor indicators showing who is active.
+  </Tab>
+  <Tab title="Comments & Mentions" icon="message-circle">
+    Add inline comments with `@username` mentions. Resolve threads once addressed.
+  </Tab>
+  <Tab title="Permissions" icon="shield">
+    Set roles like `Editor`, `Viewer`, or `Admin` per page or project.
+  </Tab>
+</Tabs>
+
+## Version History and Rollback Options
+
+Never lose work with automatic version control.
+
+<Expandable title="How to View and Restore Versions" default-open="true">
+  1. Open the page editor.
+  2. Click `History` in the sidebar.
+  3. Select a version from the timeline.
+  4. Preview diffs and click `Restore` to rollback.
+
+  Compare changes side-by-side to understand modifications.
+
+  ```javascript
+  // Example: Programmatic access via API
+  const versions = await fetch('https://api.example.com/projects/{projectId}/pages/{pageId}/versions');
+  const data = await versions.json();
+  console.log(data[0].changes); // Latest changes
+  ```
+</Expandable>
+
+<Callout kind="info">
+  Versions are saved every 30 seconds and on manual saves, ensuring comprehensive history.
+</Callout>
+
+## Search and Tagging for Easy Content Discovery
+
+Quickly locate documents across your workspace.
+
+Use global search with filters or add tags like `api`, `guide`, or `internal` during page creation.
+
+<CodeGroup tabs="Tagging,Search API">
+  ```markdown
+  ---
+  tags: ["feature", "guide"]
+  ---
+  
+  # My Feature Page
+  Content here...
+  ```
+  ```javascript
+  // Search via API
+  const results = await fetch('https://api.example.com/search?q=authentication&tags=guide');
+  console.log(results); // Filtered results
+  ```
+</CodeGroup>
+
+| Feature       | Benefit                          |
+|---------------|----------------------------------|
+| Full-text Search | Matches titles, content, tags   |
+| Tag Filters   | Narrow results by category      |
+| Saved Searches| Pin frequent queries            |
+
+<Columns cols={3}>
+  <Card title="Next Steps" icon="arrow-right" href="/quickstart">
+    Try creating your first page.
+  </Card>
+  <Card title="Collaboration Guide" icon="users" href="/introduction">
+    Dive deeper into team features.
+  </Card>
+  <Card title="Advanced Search" icon="search" href="#">
+    Explore query operators.
+  </Card>
+</Columns>

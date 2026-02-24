@@ -1,0 +1,136 @@
+---
+title: Changelog
+description: Track the latest updates, improvements, and new features released in AXANH. Stay informed about changes that impact your documentation management experience.
+---
+
+## Stay Updated
+
+<Callout kind="info" title="Subscribe for Notifications">
+Enable email notifications in your account settings to receive alerts for new releases. You can also follow our [status page](https://status.axanh.com) for real-time updates on deployments and incidents.
+</Callout>
+
+Regular updates ensure your AXANH documentation space remains secure, performant, and packed with the latest features. Check this changelog frequently to understand changes that may affect your workflows.
+
+## Recent Releases
+
+<Columns cols={3}>
+  <Card title="v1.2.0" icon="zap" href="#v120">
+    Enhanced collaboration and search.
+  </Card>
+  <Card title="v1.1.0" icon="trending-up" href="#v110">
+    Performance improvements.
+  </Card>
+  <Card title="v1.0.0" icon="rocket" href="#v100">
+    Initial stable release.
+  </Card>
+</Columns>
+
+## Upgrade Process
+
+Follow these steps to upgrade your AXANH instance safely.
+
+<Steps>
+  <Step title="Backup Your Data" icon="database">
+    Create a full backup of your documentation space.
+
+    ```
+    axanh backup --all --output=/path/to/backup
+    ```
+  </Step>
+  <Step title="Update CLI" icon="download">
+    Install the latest version of the AXANH CLI tool.
+  </Step>
+  <Step title="Run Migration" icon="settings">
+    Execute the upgrade command with your version target.
+
+    <CodeGroup tabs="CLI,Docker">
+    ````bash
+    axanh upgrade v1.2.0
+    ````
+
+    ````docker
+    docker pull axanh:latest
+    docker-compose up -d
+    ````
+    </CodeGroup>
+  </Step>
+  <Step title="Verify" icon="check-circle">
+    Test key features like search and exports.
+  </Step>
+</Steps>
+
+## v1.2.0 - 2024-10-15
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added real-time collaborative editing for documentation pages
+- Introduced advanced full-text search with filters for projects and tags
+- New export options including PDF and Markdown bundles
+
+## Improvements
+
+- Optimized page load times by `>30%` for large documentation spaces
+- Enhanced version history with diff viewer
+
+## Bug Fixes
+
+- Fixed sync issues with external Git repositories
+- Resolved mobile responsiveness problems in the editor
+
+</Update>
+
+## v1.1.0 - 2024-09-20
+
+<Update label="2024-09-20" description="v1.1.0" tags={["bugfix", "improvement"]}>
+
+## Improvements
+
+- Upgraded search indexing for faster queries on large repositories
+- Added customizable sidebar navigation for projects
+
+## Bug Fixes
+
+- Corrected authentication token refresh logic
+- Fixed drag-and-drop reordering in page trees
+
+<Expandable title="Migration Guide" default-open="false">
+If you use custom auth providers, update your config:
+
+````json
+{
+  "auth": {
+    "provider": "oauth2",
+    "tokenRefresh": { "enabled": true }
+  }
+}
+````
+</Expandable>
+
+</Update>
+
+## v1.0.0 - 2024-08-10
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+
+## New Features
+
+- Core documentation management with project organization
+- Role-based access control (RBAC) for teams
+- Integrated Markdown editor with live preview
+
+## Breaking Changes
+
+- Switched to new API namespace: `/v1/` endpoints replace `/api/`
+- Default auth now requires JWT tokens instead of API keys
+
+## Migration Notes
+
+Update your integrations to use the new endpoints. See the [API reference](/api-reference) for details.
+
+</Update>
+
+<Callout kind="tip" title="Next Steps">
+Review the migration guides in each release above. For custom setups, test in a staging environment first. Questions? [Contact support](https://axanh.com/#contact).
+</Callout>

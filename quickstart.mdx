@@ -1,0 +1,137 @@
+---
+title: Getting Started with AXANH
+description: Set up your AXANH account and create your first documentation space in just a few minutes. This guide walks you through the initial steps to begin organizing your projects.
+---
+
+## Prerequisites
+
+<Callout kind="info" title="Before You Begin">
+Ensure you have:
+- A valid email address
+- Access to your email for verification
+- Project files ready (Markdown, PDFs, or images)
+- Optional: GitHub account for version control integration
+</Callout>
+
+## Create and Verify Your Account
+
+Follow these steps to sign up and verify your AXANH account.
+
+<Steps>
+  <Step title="Sign Up" icon="user-plus">
+    Visit [https://app.axanh.com/signup](https://app.axanh.com/signup).
+
+    Choose your signup method:
+
+    <Tabs>
+      <Tab title="Email" icon="mail">
+        Enter your email and create a strong password.
+      </Tab>
+      <Tab title="Google" icon="apple">
+        Click "Continue with Google" and authorize the app.
+      </Tab>
+    </Tabs>
+  </Step>
+
+  <Step title="Verify Email" icon="check-circle">
+    Check your inbox for the verification email from AXANH.
+
+    Click the verification link or enter the code provided.
+  </Step>
+
+  <Step title="Complete Profile" icon="settings">
+    Provide your name, company details, and project focus (e.g., Civil Engineering).
+
+    Select your preferred language and timezone.
+  </Step>
+</Steps>
+
+## Navigate the Dashboard
+
+Once logged in, you land on the main dashboard at [https://dashboard.axanh.com](https://dashboard.axanh.com).
+
+<Columns cols={3}>
+  <Card title="Documentation Spaces" icon="book-open" href="#spaces">
+    Create and manage your project docs.
+  </Card>
+  <Card title="Projects" icon="folder" href="#projects">
+    Organize files and teams.
+  </Card>
+  <Card title="Integrations" icon="plug" href="#integrations">
+    Connect GitHub, Slack, and more.
+  </Card>
+</Columns>
+
+## Set Up Your First Documentation Space
+
+<Steps>
+  <Step title="Create Space" icon="plus">
+    Click **New Space** in the dashboard.
+
+    Name it (e.g., "Keltic Engineering Project") and add a description.
+  </Step>
+
+  <Step title="Add Pages" icon="file-text">
+    Create your first page:
+
+````mdx
+<CodeGroup tabs="Markdown,MDX">
+```markdown
+# Project Overview
+
+Welcome to the AXANH space for your project.
+```
+```mdx
+---
+title: Project Overview
+description: High-level project summary
+---
+
+## Goals
+
+- Deliver precise engineering designs
+- Meet US and Australian codes
+```
+</CodeGroup>
+````
+  </Step>
+</Steps>
+
+## Import Initial Project Files
+
+Upload or sync your existing files quickly.
+
+<Tabs>
+  <Tab title="Drag & Drop" icon="upload">
+    In your space, drag files into the upload area.
+
+    Supported: `.md`, `.mdx`, `.pdf`, images, ZIP archives.
+  </Tab>
+  <Tab title="GitHub Sync" icon="github">
+    Connect your repo:
+
+````bash
+git remote add axanh https://github.com/your-username/project-docs.git
+git push axanh main
+````
+
+    Then link in Integrations settings.
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+  Use version control for collaboration. Enable Git integration to track changes automatically.
+</Callout>
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Secure your spaces with API keys and teams.
+  </Card>
+  <Card title="Advanced Guides" icon="book-open" href="/guides">
+    Explore collaboration and custom workflows.
+  </Card>
+</Columns>
+
+Congratulations! Your first AXANH documentation space is ready. Customize it for your Civil Engineering projects and invite your team.
