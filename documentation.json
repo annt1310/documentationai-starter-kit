@@ -28,14 +28,16 @@
                   {
                     "title": "Introduction",
                     "path": "introduction",
-                    "icon": "home"
+                    "icon": "home",
+                    "public": false
                   },
                   {
                     "title": "Quickstart",
                     "path": "quickstart",
                     "icon": "zap"
                   }
-                ]
+                ],
+                "public": true
               },
               {
                 "group": "Core Concepts",
