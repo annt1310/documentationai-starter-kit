@@ -23,11 +23,6 @@
             "icon": "rocket",
             "pages": [
               {
-                "title": "vi",
-                "path": "vi",
-                "icon": "star"
-              },
-              {
                 "title": "Introduction",
                 "path": "introduction",
                 "icon": "home"
@@ -121,5 +116,24 @@
   },
   "ai": {
     "ai-assistant:enabled": true
+  },
+  "initialRoute": "help-center/faq/getting-started-axanh",
+  "navbar": {
+    "actions": {
+      "primary": {
+        "title": "Languge",
+        "link": ""
+      },
+      "links": [
+        {
+          "title": "English",
+          "link": "https://docs.axanh.com"
+        },
+        {
+          "title": "Vietnam",
+          "link": "https://docs.axanh.com/vi"
+        }
+      ]
+    }
   }
 }
