@@ -15,7 +15,7 @@
   "navigation": {
     "languages": [
       {
-        "language": "EN",
+        "language": "English",
         "tabs": [
           {
             "tab": "Documentation",
@@ -108,7 +108,7 @@
         ]
       },
       {
-        "language": "VN",
+        "language": "Vietnamese",
         "pages": [
           {
             "group": "Giới thiệu",
@@ -143,17 +143,7 @@
       "primary": {
         "title": "Languge",
         "link": ""
-      },
-      "links": [
-        {
-          "title": "English",
-          "link": "https://docs.axanh.com"
-        },
-        {
-          "title": "Vietnam",
-          "link": "https://docs.axanh.com/vi"
-        }
-      ]
+      }
     }
   }
 }
