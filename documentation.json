@@ -115,6 +115,6 @@
     "llms-txt:enabled": false
   },
   "ai": {
-    "ai-assistant:enabled": false
+    "ai-assistant:enabled": true
   }
 }

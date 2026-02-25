@@ -1,0 +1,32 @@
+{
+  "rewrites": [
+    {
+      "source": "/_dai/api/:path*",
+      "destination": "https://cng-ty-tnhh-axanh.documentationai.com/_dai/api/:path*"
+    },
+    {
+      "source": "/dai-assets/:path+",
+      "destination": "https://cng-ty-tnhh-axanh.documentationai.com/dai-assets/:path+"
+    },
+    {
+      "source": "/vi",
+      "destination": "https://cng-ty-tnhh-axanh.documentationai.com/vi"
+    },
+    {
+      "source": "/vi/:path*",
+      "destination": "https://cng-ty-tnhh-axanh.documentationai.com/vi/:path*"
+    },
+    {
+      "source": "/vi/llms.txt",
+      "destination": "https://cng-ty-tnhh-axanh.documentationai.com/llms.txt"
+    },
+    {
+      "source": "/vi/sitemap.xml",
+      "destination": "https://cng-ty-tnhh-axanh.documentationai.com/sitemap.xml"
+    },
+    {
+      "source": "/vi/robots.txt",
+      "destination": "https://cng-ty-tnhh-axanh.documentationai.com/robots.txt"
+    }
+  ]
+}
