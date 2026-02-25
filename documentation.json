@@ -23,6 +23,11 @@
             "icon": "rocket",
             "pages": [
               {
+                "title": "vi",
+                "path": "vi",
+                "icon": "star"
+              },
+              {
                 "title": "Introduction",
                 "path": "introduction",
                 "icon": "home"
