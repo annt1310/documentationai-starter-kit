@@ -15,7 +15,7 @@
   "navigation": {
     "languages": [
       {
-        "language": "Vietnamese",
+        "language": "EN",
         "tabs": [
           {
             "tab": "Documentation",
@@ -108,8 +108,19 @@
         ]
       },
       {
-        "language": "English",
-        "pages": []
+        "language": "VN",
+        "pages": [
+          {
+            "group": "Giới thiệu",
+            "pages": [
+              {
+                "title": "Về AXANH",
+                "path": "v-axanh",
+                "icon": "lucide-party-popper"
+              }
+            ]
+          }
+        ]
       }
     ]
   },
