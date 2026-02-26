@@ -34,7 +34,8 @@
                   {
                     "title": "Quickstart",
                     "path": "quickstart",
-                    "icon": "zap"
+                    "icon": "zap",
+                    "content-width": "wide"
                   }
                 ],
                 "public": true
